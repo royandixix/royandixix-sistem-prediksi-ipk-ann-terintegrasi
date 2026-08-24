@@ -1,0 +1,2 @@
+<div id="app-flash" class="hidden" data-success="<?php echo e(session('success')); ?>" data-error="<?php echo e(session('error')); ?>" data-warning="<?php echo e(session('warning')); ?>" data-info="<?php echo e(session('info')); ?>"></div>
+<?php /**PATH /Users/mac/Downloads/sistem-prediksi-ipk-ann-terintegrasi 2/resources/views/partials/alerts.blade.php ENDPATH**/ ?>

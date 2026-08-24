@@ -1,0 +1,77 @@
+{
+  "source_files": {
+    "Akm20231.xlsx": {
+      "rows": 746,
+      "semester": "20231",
+      "role": "Master populasi dan IPS Semester 1"
+    },
+    "Akm20232.xlsx": {
+      "rows": 745,
+      "semester": "20232",
+      "role": "IPS Semester 2"
+    },
+    "Data Mhs.xlsx": {
+      "rows": 9913,
+      "role": "IPS Semester 3-5 dan IPK target Semester 6"
+    }
+  },
+  "filter": {
+    "program_studi": "Teknik Informatika",
+    "kode_prodi": "55201",
+    "master_file": "Akm20231.xlsx",
+    "master_rows_all_programs": 746,
+    "master_rows_after_filter": 415,
+    "nim_sanity_prefix": "232"
+  },
+  "source_rows": 11404,
+  "unique_students": 415,
+  "cohort_2023_students": 415,
+  "cohort_2023_target_students": 415,
+  "research_samples_included": 415,
+  "research_records_imported": 415,
+  "research_samples_excluded": 0,
+  "incomplete_samples": 75,
+  "ann_ready_samples": 340,
+  "default_split": {
+    "training_percent": 80,
+    "testing_percent": 20,
+    "training_count": 272,
+    "testing_count": 68,
+    "random_seed": 42
+  },
+  "availability": {
+    "ips_1": 415,
+    "ips_2": 414,
+    "ips_3": 377,
+    "ips_4": 365,
+    "ips_5": 357,
+    "ipk_akhir_aktual": 345
+  },
+  "available_terms": {
+    "20231": 415,
+    "20232": 414,
+    "GANJIL2425": 377,
+    "GENAP2425": 365,
+    "GANJIL2526": 357,
+    "GENAP2526": 345
+  },
+  "students_with_4_source_terms": 340,
+  "students_with_incomplete_source_terms": 75,
+  "mapping": {
+    "ips_1": "Akm20231.xlsx → filter Kode Prodi 55201 → IP Semester (20231)",
+    "ips_2": "Akm20232.xlsx → Kode Prodi 55201 → IP Semester (20232)",
+    "ips_3": "Data Mhs.xlsx → IPS GANJIL2425",
+    "ips_4": "Data Mhs.xlsx → IPS GENAP2425",
+    "ips_5": "Data Mhs.xlsx → IPS GANJIL2526",
+    "ipk_akhir_aktual": "Data Mhs.xlsx → IPK GENAP2526 (IPK kumulatif Semester 6)"
+  },
+  "target_program": "Teknik Informatika",
+  "target_program_code": "55201",
+  "target_nim_prefixes": [
+    "232"
+  ],
+  "preprocessing_method": "filter_prodi_55201_join_nim_v3",
+  "important_note": "Populasi penelitian dibentuk dari Akm20231 dengan filter Kode Prodi=55201. Hasil filter adalah 415 mahasiswa Teknik Informatika. Data semester lain digabung berdasarkan NIM; mahasiswa dengan data lanjutan yang hilang tetap dipertahankan sebagai anggota populasi dan tidak diganti dengan prodi lain.",
+  "research_records_excluded": 0,
+  "exclusion_reasons": {}
+}

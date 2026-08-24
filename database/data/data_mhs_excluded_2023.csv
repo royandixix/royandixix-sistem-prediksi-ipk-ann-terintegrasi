@@ -1,0 +1,76 @@
+﻿nim,nama,kode_prodi,missing_fields,reason
+232005,ARSAM ARISMAN,55201,ips_5,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232006,ELI HELUKA,55201,ips_4|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232007,EDMAN TANGJONG,55201,ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232010,MUH.RAYA FACHRIL KADARI,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232015,ADRIAN IBRAHIM MOVIC,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232031,M. ANDIKA WAHYUDIARTO,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232033,AHMAD EFENDY,55201,ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232034,YULIADI NUR PRATAMA,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232038,MUH. LUTHFI SYAHPUTRA,55201,ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232047,AHMAD ZAKY ALMUNAWAR,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232076,TRIMASLI SULLE RANNU,55201,ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232077,SYAHRIAL AZMI,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232078,IAN FAUZAN,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232087,MARSAL MUSTAFA,55201,ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232089,MUHAMMAD NAUFAL,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232093,MUH ARYA PUTRA KADIR BAKAR,55201,ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232104,YUD BRYAWAN,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232117,MARLON JUNIARTA GONSALES,55201,ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232126,FADHILAH AL FATTAH,55201,ips_4,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232131,ANASTASYA PAGASIS,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232133,HUSEIN JAFAR ALJAWAD TUKUWAIN,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232144,TAUFAN PALA'BIRAN,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232158,MUHAMMAD ARILZAHLY RIZQULLAH,55201,ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232161,EZRA THIERY HENDRY PATANDEAN,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232171,ARJUNA IMANUEL SIMA,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232186,NOVITA ANJELIKA,55201,ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232197,MUHAMMAD FATTAHUL KHAIR,55201,ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232210,SATYANUGRAH MANTONG,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232216,LA ODE MUH RAFLY,55201,ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232218,TANZIL KURNIAWAN,55201,ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232221,A.ZAIDAAN ZUL KARAMI,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232222,MUH YUNUS,55201,ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232223,JEREMMY EDWARD RENGKUAN,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232229,MUHAMMAD IQBAL H. JAFAR,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232230,AMIRUL HUSNAN,55201,ips_3,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232231,BREKA BAAN,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232237,MIKHZEL PRATAMA NDAWU,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232248,TIARA,55201,ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232250,MUH.MAULID MAULANA,55201,ips_5,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232265,BREDLY RIMBA LANTANG,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232292,AGRYANTO PABINTAN,55201,ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232294,AHMAD ALWAN ARAFAH,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232295,ST. ATIKAH BADRIYAH,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232297,RISKA FEBRIANI KAMAYANTI,55201,ips_3|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232309,FERNANDO BOBONGLANGI,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232311,NATHALIA,55201,ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232313,HELSEN LIWAN,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232318,SRIWANDA LESTARI DASWI,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232323,SHENDY PIBRAL,55201,ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232327,ANDI MUH PANGERAN MAULANA,55201,ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232331,ANGGA SAPUTRA,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232339,FAJRI MULYABADI SARDINAR,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232344,WIRAGEMA GILBERTHO MANGAMBE,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232349,MUHAMMAD ASHRAF HIDAYAT,55201,ips_2|ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232353,MUH FAHLEVY SYAHRAWAN,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232356,M.NADHIR APRILLA PAHRUDDIN,55201,ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232357,FERLY IRIANTO TANDIARRANG,55201,ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232363,MUHAMMAD ALIF WIRAWAN,55201,ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232364,MAHIRO RENIWURYAAN,55201,ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232368,WILLYAM ADAM TODING ALLO,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232371,MUHAMMAD RIZKI DEWANTARA ZAI,55201,ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232375,NANDITA PRAMESTI AULIA,55201,ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232376,MUHAMMAD ILDAM IRSANDI,55201,ips_4|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232378,RHEKAL DEKSON MALATTA,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232382,IRWAN MESAKADA,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232387,MUH FARHAM SAPUTRA,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232388,ANDI KHUSNUL KHATIMAH,55201,ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232395,RANGGA AIMAL SAPUTRA,55201,ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232397,INTAN DODE' LONDONG PARE,55201,ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232399,JEANCA JAYADI,55201,ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232400,DINA AULIYAH MASKUR,55201,ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232401,MUH ICHSAN MAMALA,55201,ips_3|ips_4|ips_5|ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232403,ANDI HASYIM,55201,ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232406,DWIKI JUNARDI PUTRA,55201,ipk_akhir_aktual,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
+232407,AWALUDDIN HATTA,55201,ips_4,Tidak digunakan untuk training ANN sampai input IPS1-5 dan target tersedia lengkap.
